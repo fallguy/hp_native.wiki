@@ -30,9 +30,9 @@ Start the project:
 The application should appear on your mobile device.
 
 **iOS:**
-1. Download Xcode (if you don't have it): `https://developer.apple.com/xcode/`
+1. Download Xcode (if you don't have it): https://developer.apple.com/xcode/
 2. Open Xcode.
 3. From the top nav, go into `Preferences` -> `Locations` -> `Command Line Tools`. Set your own version of Xcode.
-4. In the terminal, press `i`.
+4. In the terminal, press i.
 
 The application should appear on your mobile device simulator.
