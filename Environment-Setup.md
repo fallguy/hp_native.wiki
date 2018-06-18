@@ -1,5 +1,5 @@
 Clone down the repo:
-`git clone https://github.com/fallguy/endpoint_testing.git`
+`git clone https://github.com/fallguy/hp_native.git`
 
 Go into the root directory:
 `cd hp_native`
