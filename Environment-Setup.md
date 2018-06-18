@@ -13,6 +13,7 @@ Install yarn (if you don't already have it):
 
 Initialize the aws backend:
 `awsmobile init 4b0c9621-c451-4e3f-98c4-70c47485d45d`
+
 [Follow the commands in your terminal]
 
 If aws-export.js is located in your root directory:
@@ -21,14 +22,14 @@ If aws-export.js is located in your root directory:
 Start the project:
 `yarn start`
 
-Android:
+**Android:**
 
 1. Download the Expo app
 2. With Expo, scan the QSR code from your terminal.
 
 The application should appear on your mobile device.
 
-iOS:
+**iOS:**
 1. Download Xcode (if you don't have it): `https://developer.apple.com/xcode/`
 2. Open Xcode.
 3. From the top nav, go into `Preferences` -> `Locations` -> `Command Line Tools`. Set your own version of Xcode.
