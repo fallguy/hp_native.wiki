@@ -12,7 +12,7 @@ Install yarn (if you don't already have it):
 * `yarn install`
 
 Initialize the aws backend:
-* `awsmobile init 4b0c9621-c451-4e3f-98c4-70c47485d45d`
+* `awsmobile init b7429004-6cdf-4f46-a3d2-a59bdb134c1e `
 
 [Follow the commands in your terminal]
 
