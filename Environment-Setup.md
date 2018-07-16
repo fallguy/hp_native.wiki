@@ -1,6 +1,6 @@
 ## Install Tooling
-`brew install npm
-brew install yarn`
+`brew install npm`
+`brew install yarn`
 
 Clone down the repo:
 * `git clone https://github.com/fallguy/hp_native.git`
