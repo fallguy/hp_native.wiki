@@ -1,18 +1,22 @@
 ## Install Tooling
-```brew install npm
-brew install yarn```
+```
+brew install npm
+
+brew install yarn
+
+npm install awsmobile-cli
+```
+
 
 Clone down the repo:
-* `git clone https://github.com/fallguy/hp_native.git`
-
-Go into the root directory:
-* `cd hp_native`
-
-Install yarn (if you don't already have it):
-* `yarn install`
+```
+git clone https://github.com/fallguy/hp_native.git`
+cd hp_native
+yarn install
+```
 
 Initialize the aws backend:
-* `awsmobile init b7429004-6cdf-4f46-a3d2-a59bdb134c1e `
+* `awsmobile init b7429004-6cdf-4f46-a3d2-a59bdb134c1e`
 
 [Follow the commands in your terminal]
 
