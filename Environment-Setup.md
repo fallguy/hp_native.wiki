@@ -1,9 +1,7 @@
 ## Install Tooling
 ```
 brew install npm
-
 brew install yarn
-
 npm install awsmobile-cli
 ```
 
