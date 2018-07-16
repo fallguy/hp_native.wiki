@@ -6,7 +6,7 @@ npm install awsmobile-cli
 ```
 
 
-Setup the Project:
+## Setup the Project:
 ```
 git clone https://github.com/fallguy/hp_native.git`
 cd hp_native
