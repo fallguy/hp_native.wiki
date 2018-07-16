@@ -14,15 +14,21 @@ yarn install
 ```
 
 Initialize the aws backend:
-* `awsmobile init b7429004-6cdf-4f46-a3d2-a59bdb134c1e`
+```
+awsmobile init b7429004-6cdf-4f46-a3d2-a59bdb134c1e
+```
 
 [Follow the commands in your terminal]
 
 If aws-export.js is located in your root directory:
-* `mv aws-export.js src/`
+```
+mv aws-export.js src/
+```
 
 Start the project:
-* `yarn start`
+```
+yarn start
+```
 
 **Android:**
 
