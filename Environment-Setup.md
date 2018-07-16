@@ -1,14 +1,14 @@
+## Install Tooling
+`brew install npm
+brew install yarn`
+
 Clone down the repo:
 * `git clone https://github.com/fallguy/hp_native.git`
 
 Go into the root directory:
 * `cd hp_native`
 
-Install npm:
-* `npm install`
-
 Install yarn (if you don't already have it):
-* `brew install yarn`
 * `yarn install`
 
 Initialize the aws backend:
